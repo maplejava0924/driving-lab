@@ -5,7 +5,7 @@
 ## 実行・配信
 - アプリ本体：`public/index.html`（外部ライブラリなし）。
 - PC：HTMLをブラウザで開く。または `python3 -m http.server 8000 --directory public` で localhost を開く。
-- Render Static Site：main、ビルド `true`、公開ディレクトリ `public`、自動デプロイ有効。GitHubは非公開だが配信URLおよびブラウザに届くコードは公開される。
+- Render Static Site：main、ビルド `true`、公開ディレクトリ `public`、自動デプロイ有効。GitHubリポジトリと配信URLは公開。事業資料・顧客情報・認証情報は登録しない。
 - iPad：SafariでHTTPS URLを開き、端末の傾き→傾き許可・開始→中立設定。水平補正ON/OFFを比較する。実機検証は未実施。
 
 ## 操作
@@ -17,4 +17,4 @@
 2027-01-01 Chromium/Playwrightでキー入力、後退・停止、接触・再試行、場面・視点切替、未校正ペダルの停止保持、CSV、390px幅、模擬傾き入力を確認。模擬Gamepadで両課題を接触なしで達成。iPad実機、HORI実機、低性能PC、顧客価値、実車転移は未確認。元の開発資料・テストは欅の開発ページのv0.1 ZIP参照。
 
 ## 開発記録
-[リアルな自宅教習シミュレーター（Notion）](https://app.notion.com/p/4385b1ce17b181459d4fd502d10e2df0) を事業側の記録先とする。旧ローカルdriving-labは未取得のため今回のHTMLは独立試作。
+事業側の記録・検証資料は非公開の別管理とする。旧ローカルdriving-labは未取得のため今回のHTMLは独立試作。
